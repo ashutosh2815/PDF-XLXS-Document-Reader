@@ -1,0 +1,6 @@
+streamlit>=1.10
+pandas
+pdfplumber
+openpyxl
+sentence-transformers>=2.2.2  # optional but recommended for better retrieval
+faiss-cpu                   # optional, for efficient vector search
